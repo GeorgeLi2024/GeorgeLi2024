@@ -2,8 +2,8 @@
 
 ## Consulting and coaching
 
-- [GeorgeLiChess](https://georgelichess.com/chess-coach)
-- [GeorgeLiPoker](https://georgelipoker.com/mental-game)
+- [George Li Chess](https://georgelichess.com/chess-coach)
+- [George Li Poker](https://georgelipoker.com/mental-game)
 - [George Li Tutoring](https://georgelitutoring.com/tutoring/sat-act)
 - [George Li Admissions](https://georgeliadmissions.com/advising/college)
 - [George Li Mentoring](https://georgelimentoring.com/college-planning)
